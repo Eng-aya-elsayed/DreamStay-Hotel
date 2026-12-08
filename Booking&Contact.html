@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Eng / Aya elsayed ahmed">
+    <title>Booking&Contact-DreamStay Hotel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSibd9Iut6USFC9v10PH8H1ykKwcO_hPPszEoc1txonhA&s=10"
+        type="image/x-icon">
+
+</head>
+
+<body>
+    <header>
+        <h1>
+            Booking & Contact
+        </h1>
+        <p><b>Book Your Stay</b></p>
+        <p><b><i>Your perfect getaway is just one step away!</i></b></p>
+        <nav class="navbar">
+            <ul>
+                <li>
+                    <a href="home.html">HOME</a>
+                </li>
+                <li>
+                    <a href="rooms.html">ROOMS</a>
+                </li>
+                <li>
+                    <a href="services.html">Services</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2 class="hp">Booking Form</h2>
+            <form>
+                <fieldset>
+                    <legend>Booking Form</legend>
+                    <div>
+                        <h3 class="inph">Personal Information</h3>
+                        <label for="FULLN">Full Name: </label>
+                        <input type="text" name="FULL NAME" id="FULLN" placeholder="AHMED, MONIR , AMR , MAHMOUD"
+                            required>
+                        <br>
+                        <label for="Email">Email Address: </label>
+                        <input type="email" name="Email" id="Email" placeholder="Exampl@gmail.com" required>
+                        <br>
+                        <label for="phoN">Phone Number: </label>
+                        <input type="number" id="phoN" minlength="11" name="phoneNO" placeholder="01*********" required>
+                        <br>
+
+                    </div>
+                    <div>
+                        <h3 class="inph">Booking Details</h3>
+                        <label for="checkin">Check-in Date</label>
+                        <input type="datetime-local" id="checkin" name="Check-in-Date" required>
+                        <br>
+                        <label for="checkout">Check-out Date</label>
+                        <input type="datetime-local" id="checkout" name="Check-out-Date" required>
+                        <br>
+
+
+                    </div>
+                    <div>
+                        <h4>Choose Your Room Type:</h4>
+                        <input type="radio" value="standard" name="room" id="standard">
+                        <label for="standard">Standard Room</label>
+                        <br>
+                        <input type="radio" value="deluxe" name="room" id="deluxe">
+                        <label for="deluxe">Deluxe Room</label>
+                        <br>
+                        <input type="radio" value="luxury" name="room" id="luxury">
+                        <label for="luxury">Luxury Suite</label>
+                        <br>
+
+                    </div>
+                    <div>
+                        <h4>Choose the number of guests : </h4>
+                        <input type="checkbox" name="G" value="1 Guest" id="1G">
+                        <label for="1G">1Guest</label>
+                        <br>
+                        <input type="checkbox" name="G" value="2 Guests" id="2G">
+                        <label for="2G">2 Guests</label>
+                        <br>
+                        <input type="checkbox" name="G" value="3 Guests" id="3G">
+                        <label for="3G">3 Guests</label>
+                        <br>
+                        <input type="checkbox" name="G" value="4 Guests" id="4G">
+                        <label for="4G">4 Guests</label>
+                        <br>
+                        <input type="checkbox" name="G" value="5 Guest" id="5G">
+                        <label for="5G">5 Guest</label>
+                        <br>
+                    </div>
+                    <div>
+                        <h4>Payment Method:</h4>
+                        <input type="radio" value="Credit Card" name="payment" id="Credit Card">
+                        <label for="standard">Credit Card</label>
+                        <br>
+                        <input type="radio" value="Cash" name="payment" id="Cash">
+                        <label for="Cash">Cash</label>
+                        <br>
+                        <input type="radio" value="PayPal" name="payment" id="PayPal">
+                        <label for="PayPal">PayPal</label>
+                        <br>
+
+                    </div>
+                    <h4>Additional Notes</h4>
+                    <textarea minlength="3" placeholder="Do you have any special requests? Let us know"></textarea>
+                    <br>
+                    <input type="submit" value="Book now!">
+                    <input type="reset" value="Reset">
+                </fieldset>
+            </form>
+        </section>
+        <section>
+            <h2 class="hp">
+                Contact Us
+            </h2>
+            <p><b>Have questions or need assistance? We are always happy to help!</b></p>
+            <ul>
+                <li>
+                    Address: 123 Dream Street, Cairo, Egypt.
+                </li>
+                <li>
+                    Phone: +20 100 123 4567
+                </li>
+                <li>
+                    Email: <a href="mailto: info@dreamstayhotel.com">info@dreamstayhotel.com</a>
+                </li>
+            </ul>
+            <br>
+            <h2 class="hp">Our Working Hours:</h2>
+            <p>24 Hours – 7 Days a Week.</p>
+        </section>
+    </main>
+    <footer>
+        <p>Thank you for choosing DreamStay Hotel!</p>
+        <p>We look forward to welcoming you.</p>
+        <p>© 2026 DreamStay Hotel. All Rights Reserved.</p>
+    </footer>
+</body>
+
+</html>
